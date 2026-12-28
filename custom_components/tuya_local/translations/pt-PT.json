@@ -126,6 +126,12 @@
             }
         }
     },
+    "issues": {
+        "deprecated_camera_platform": {
+            "title": "A plataforma de câmera Tuya Local está obsoleta",
+            "description": "A plataforma de câmera Tuya Local está obsoleta e será removida em uma versão futura. Altere o arquivo de configuração {config_filename} para usar entidades de baixo nível separadas para cada controle (switch, select, event etc)."
+        }
+    },
     "entity": {
         "binary_sensor": {
             "direction": {
@@ -156,6 +162,7 @@
                             "chamber_low_temperature": "Proteção contra baixa temperatura da câmara",
                             "chamber_overheat": "Proteção contra superaquecimento da câmara",
                             "communication_error": "Erro de comunicação",
+                            "door_open": "Porta aberta",
                             "drain_blocked": "Bloqueio de drenagem",
                             "evaporation_tray_low_temperature": "Proteção contra baixa temperatura da bandeja de evaporação",
                             "evaporation_tray_overheat": "Proteção contra superaquecimento da bandeja de evaporação",
@@ -163,6 +170,8 @@
                             "firewall_sensor_fault": "Falha do sensor de firewall",
                             "gas_leak": "Proteção contra vazamento de gás",
                             "heating_fault": "Falha de aquecimento",
+                            "high_temperature": "Proteção contra alta temperatura",
+                            "low_temperature": "Proteção contra baixa temperatura",
                             "no_water": "Proteção contra falta de água",
                             "ok": "OK",
                             "overflow": "Proteção contra transbordamento",
@@ -354,6 +363,19 @@
                     }
                 }
             },
+            "fireplace": {
+                "name": "Lareira",
+                "state_attributes": {
+                    "preset_mode": {
+                        "state": {
+                            "low": "Baixo",
+                            "medium": "Médio",
+                            "high": "Alto",
+                            "flame_only": "Somente chama"
+                        }
+                    }
+                }
+            },
             "heater": {
                 "name": "Aquecedor",
                 "state_attributes": {
@@ -451,6 +473,7 @@
                             "medium": "Médio",
                             "high": "Alto",
                             "strong": "Forte",
+                            "fresh": "Fresco",
                             "displayoff": "Exibição desligada"
                         }
                     }
@@ -645,7 +668,9 @@
                     "hotwater_cool": "Água quente e resfriamento",
                     "hotwater_heat": "Água quente e aquecimento",
                     "hotwater_auto": "Água quente e automática",
-                    "hotwater_floor_heat": "Água quente e aquecimento do chão"
+                    "hotwater_floor_heat": "Água quente e aquecimento do chão",
+                    "on": "Ligado",
+                    "linked": "Ligado"
                 }
             },
             "initial_state": {
@@ -704,6 +729,13 @@
                     "slovak": "Slovenčina",
                     "thai": "ไทย",
                     "vietnamese": "Tiếng Việt",
+                    "english_au": "English (Australia)",
+                    "english_ca": "English (Canada)",
+                    "english_in": "English (India)",
+                    "english_us": "English (United States)",
+                    "french_ca": "Français (Canada)",
+                    "hindi": "हिंदी",
+                    "spanish_us": "Español (Estados Unidos)",
                     "off": "Desligado"
                 }
             },
@@ -724,7 +756,12 @@
                     "custom": "Personalizado",
                     "mode_1": "Modo 1",
                     "mode_2": "Modo 2",
-                    "mode_3": "Modo 3"
+                    "mode_3": "Modo 3",
+                    "door": "Porta",
+                    "timer": "Temporizador",
+                    "24h": "24 horas",
+                    "30m": "30 minutos",
+                    "1m": "1 minuto"
                 }
             },
             "mopping": {
@@ -1317,7 +1354,12 @@
                     "drain_normal_water": "Drenar água normal",
                     "high_temperature_emptying": "Esvaziamento de alta temperatura",
                     "high_temperature_emptied": "Esvaziado em alta temperatura",
-                    "storage": "Armazenamento"
+                    "storage": "Armazenamento",
+                    "covered": "Coberto",
+                    "cover_detected": "Cobertura detectada",
+                    "boost": "Impulsionar",
+                    "from_grid": "Da rede",
+                    "generating": "Gerando"
                 }
             },
             "time_remaining": {

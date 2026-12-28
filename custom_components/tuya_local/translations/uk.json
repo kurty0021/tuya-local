@@ -126,6 +126,12 @@
             }
         }
     },
+    "issues": {
+        "deprecated_camera_platform": {
+            "title": "Платформа камери Tuya Local застаріла",
+            "description": "Платформа камери Tuya Local застаріла і буде видалена в майбутньому випуску. Будь ласка, змініть конфігурацію {config_filename}, щоб використовувати окремі низькорівневі сутності для кожного керування (перемикач, вибір, подія тощо)."
+        }
+    },
     "entity": {
         "binary_sensor": {
             "direction": {
@@ -156,6 +162,7 @@
                             "chamber_low_temperature": "Низька температура камери",
                             "chamber_overheat": "Перегрів камери",
                             "communication_error": "Помилка зв'язку",
+                            "door_open": "Відкриті двері",
                             "drain_blocked": "Заблокований злив",
                             "evaporation_tray_low_temperature": "Низька температура піддона для випарника",
                             "evaporation_tray_overheat": "Перегрів піддона для випарника",
@@ -163,6 +170,8 @@
                             "firewall_sensor_fault": "Несправність датчика пожежної стіни",
                             "gas_leak": "Витік газу",
                             "heating_fault": "Несправність нагріву",
+                            "high_temperature": "Висока температура",
+                            "low_temperature": "Низька температура",
                             "no_water": "Немає води",
                             "ok": "OK",
                             "overflow": "Переповнення",
@@ -354,6 +363,19 @@
                     }
                 }
             },
+            "fireplace": {
+                "name": "Камін",
+                "state_attributes": {
+                    "preset_mode": {
+                        "state": {
+                            "low": "Низький",
+                            "medium": "Середній",
+                            "high": "Високий",
+                            "flame_only": "Тільки полум'я"
+                        }
+                    }
+                }
+            },
             "heater": {
                 "name": "Обігрівач",
                 "state_attributes": {
@@ -451,6 +473,7 @@
                             "medium": "Средний",
                             "high": "Высокий",
                             "strong": "Сильный",
+                            "fresh": "Свежий",
                             "displayoff": "Дисплей выкл"
                         }
                     }
@@ -645,7 +668,9 @@
                     "hotwater_cool": "Гаряча вода та охолодження",
                     "hotwater_heat": "Гаряча вода та нагрівання",
                     "hotwater_auto": "Гаряча вода та авто",
-                    "hotwater_floor_heat": "Гаряча вода та тепла підлога"
+                    "hotwater_floor_heat": "Гаряча вода та тепла підлога",
+                    "on": "Увімк",
+                    "linked": "Пов'язаний"
                 }
             },
             "initial_state": {
@@ -704,6 +729,13 @@
                     "slovak": "Slovenčina",
                     "thai": "ไทย",
                     "vietnamese": "Tiếng Việt",
+                    "english_au": "English (Australia)",
+                    "english_ca": "English (Canada)",
+                    "english_in": "English (India)",
+                    "english_us": "English (United States)",
+                    "french_ca": "Français (Canada)",
+                    "hindi": "हिंदी",
+                    "spanish_us": "Español (Estados Unidos)",
                     "off": "Вимк"
                 }
             },
@@ -724,7 +756,12 @@
                     "custom": "Користувацький",
                     "mode_1": "Режим 1",
                     "mode_2": "Режим 2",
-                    "mode_3": "Режим 3"
+                    "mode_3": "Режим 3",
+                    "door": "Двері",
+                    "timer": "Таймер",
+                    "24h": "24 години",
+                    "30m": "30 хвилин",
+                    "1m": "1 хвилина"
                 }
             },
             "mopping": {
@@ -1317,7 +1354,12 @@
                     "drain_normal_water": "Злив нормальної води",
                     "high_temperature_emptying": "Висока температура спорожнення",
                     "high_temperature_emptied": "Висока температура спорожнена",
-                    "storage": "Зберігання"
+                    "storage": "Зберігання",
+                    "covered": "Покрито",
+                    "cover_detected": "Виявлено покриття",
+                    "boost": "Підвищення",
+                    "from_grid": "З сітки",
+                    "generating": "Генерація"
                 }
             },
             "time_remaining": {

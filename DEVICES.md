@@ -2,8 +2,10 @@
 
 ### Heaters
 
+- 4CE electric fireplace
 - Advanced Fires 1500 electric fireplace
 - Amantii Bespoke R1-2-AP1 and TRD Lumina fireplaces
+- Amberglo Media Wall fireplace
 - AMOS CY-B06ERW oil radiator
 - Andersson GSH heater
 - Arlec 2200W and 2400W panel heaters, CEH243HA ceramic heater
@@ -14,10 +16,12 @@
 - Blumfeldt/Klarstein Cosmic Beam Smart 24 infrared radiant heater
 - Brandon Basics towel warmer
 - Breville AirRounder Plus Connect and AllRounder purifier heaters
+- Bringer BREF450 infrared heater
 - Bonaire HPC5200020 electric heater
 - BVF CP1 heater
 - Caldo Up T fan heater
 - Calex Smart Convector heater
+- Castle Heaters NR series heater
 - Cecotec ReadyWarm 8400 Fan and 2000 Max Box Ceramic heaters
 - Cixi Jemell PTC-1919 PTC heater
 - Cleverio AR10/AR20 panel heaters
@@ -128,6 +132,7 @@
 - Daizuki heat pump
 - Della air conditioner
 - De'Longhi Pinguino portable air conditioner
+- Deye solar air conditioner
 - Duux Blizzard and North portable air conditioners
 - Eberg Cooly C35HD
 - Eberg Qubo Q40HD
@@ -183,6 +188,7 @@
 - TroniTechnik Hellnar Klimagerät
 - Trotec PAC-W 2600 SH heat pump
 - TruCool TC1160 air conditioner
+- Turbro Greenland GL14 RV air conditioner
 - Vaco Moby Blue 14 / Arrifana 16 portable heat pump
 - Vivax Cool ACP-12CH35REWI
 - Vivion 300123/4/5 air conditioners
@@ -277,6 +283,7 @@
 ### Thermostats
 
 - 4-TH quad temperature/humidity smart switch
+- Acmelec AE-T7-D thermostat
 - Alpine Saunas Helsinki sauna controller
 - Arlec PCTH01HA temperature/humidity smart switch
 - Atorch AT4PTW DIN rail thermostat
@@ -289,7 +296,7 @@
 - Beca BHT-12 thermostat smartplug
 - Beok TCB/W38 thermostat (also sold as RT-70 under other brands)
 - Beok TGR81 thermostat _(also reported working with Myuet ME98, Avatto WT81/ME81)_
-- Beok SH-TGM50-WP, TGM50, TOL47, TR8B thermostats
+- Beok SH-TGM50-WP, TGM50, TOL47, TR8B, TCC31  thermostats
 - Beok TR9B _(rebadged as Vancoo and perhaps others)_, TR9B-AC2 thermostats
 - BHT-002-GALW and GABW thermostats _(rebadged as many different brands)_
 - Brade MC6 thermostat _(rebadged as many different brands)_
@@ -345,13 +352,13 @@
 - ProWarm Touch Button S series underfloor heating controller
 - Psmart T436 thermostat
 - Rhino King XNW-AC 3-speed, Smart AC, H7 central HVAC thermostats
+- RTI-Tek T2G, T5E-WF thermostats
 - RYRA TYTE-D1 thermostat with energy monitoring
 - Sajun steam room
 - Salcar T9W thermostat _(likely also Tellur TSH02)_
 - Saswell C16 thermostat _(rebadged as Warmme, Klima and others)_
 - Saswell T29UTW thermostat
 - SimPal TY-130 thermostat switch
-- T5E-WF thermostat
 - Tellur thermostat
 - Teploluxe MCS350 thermostat
 - Tervix Pro Line thermostat
@@ -473,7 +480,7 @@
 - Princess Smart air cooler
 - Princess Smart Tower fan
 - Prism+ Oasis Pro ceiling fan with RGBCCT light
-- Pro Breeze AirFlo 43" pedestal fan
+- Pro Breeze 40" Bladeless tower and AirFlo 43" pedestal fans
 - Pureborne HTF1001 tower fan
 - Qiachip QI-FLRC-1 ceiling fan with light
 - Reiga ceiling fans with and without light
@@ -494,6 +501,7 @@
 - TMWF02 fan controller
 - Treatlife DS02-F fan switch
 - Treatlife DS03 fan with dimmable light
+- Vantes Fresh Air Display ventilation
 - Varin CFWI50 RGBCW ceiling fan
 - Varin VA-E003 and VA-002 ceiling fans with light
 - Vivohome AirBoost Louver Series register booster fan
@@ -515,6 +523,7 @@
 - Cleverio AP100 air purifier
 - ComfortZone AP100 air purifier
 - Dayette AP409 air purifier
+- Djive Flowmate ARC Casual purifiying fan
 - Duux Bright air purifier
 - essentials portable air purifier
 - Himox H05 and H06 air purifiers
@@ -545,6 +554,7 @@
 - TrueLife P3 and P7 air purifiers
 - Vephos True air purifier
 - Vestfrost VP-A1Z40HW air purifier
+- Vibrix PureFlow30 air purifier
 - Vork VK6067AW air purifier
 - Webber AP9750 and APG7800 air purifiers
 
@@ -593,8 +603,7 @@
 - Morris MDB-12160HIW dehumidifier
 - NWT WDH-02EM and WDH-10EN dehumidifiers
 - Point PODH20 dehumidifier
-- Pro Breeze 30L dehumidifier
-- Pro Breeze D-23 dehumidifier
+- Pro Breeze 30L, D-23, D-18W dehumidifiers
 - Qlima D720, D812, D820A dehumidifiers
 - Rohnson R-9530 dehumidifier
 - Sefaul Q8 dehumidifier
@@ -646,7 +655,7 @@
 
 - Asakuki aroma diffuser with light (newer devices seem to require the Dituo config below)
 - Cadance ultrasonic aroma diffuser with light and music playback
-- Calex V2 aroma diffuser
+- Calex V2 and Flame aroma diffusers
 - Delixing KCL-1802A-M aroma diffuser
 - Dituo DT-1522-YN aroma diffuser
 - Etersky aroma diffuser with light
@@ -675,6 +684,8 @@
 - Casdon KG1 inline water dispenser
 - Casdon TD Pro 2, TD Pro 3 and T2E ovens
 - Cecofry 5500 Connected air fryer
+- Dunavox DVS-25.65 wine cooler
+- EA dual zone car fridge
 - Etna VW644MC dishwasher, AB791 range hood
 - Fiesta DK-1G smart kettle
 - FRE1L4 water chiller
@@ -692,6 +703,8 @@
 - Kogan glass 1.7L smart kettle (at least 2 different variants)
 - Korex AX-WF306N smart kettle
 - Leoffen LFIM6000 ice cube maker
+- Mowe MW278I induction hob
+- Mowe Slim range hood
 - Recteq RT-700, RT-800 Deck Boss, RT-1250, RT-B380X grills
 - Rohnson R-2858 SmartChef XL soft cooking air fryer
 - Setti+ KT950W smart kettle
@@ -734,7 +747,8 @@
 - Ketotek KTEM06pro energy meter
 - MatSee Plus bidirectional two channel clamp meter (multiple variants)
 - Meterk single phase clamp meter
-- Ourtop ATMS100133 energy meter
+- MTY2 energy monitoring circuit breaker
+- Ourtop ATMS100133 and ATMS100115 energy meters
 - Owon PC341 3 in 16 out clamp energy meter
 - Parkside PG/PMW-300 solar inverter
 - PC311-TY 2 phase power clamp meter
@@ -871,6 +885,7 @@ the best option.
 - Mirabella Genio smartplug with USB
 - Moes 3-gang switch
 - Moes 4-gang (quad) switch
+- Moes BAT-80A automatic transfer switch for grid-inverter-battery systems
 - Moes motion sensor smart switch
 - Moes PIR wall switch
 - Moes Star Feather Scene Switches (3 and 4 gang tested)
@@ -958,9 +973,11 @@ of device.
 - Atomi smart color string light
 - Blitzwolf BW-LT31 LED strip
 - Brilliant Smart 22W twin flood lights with motion sensor
+- Brilliant Smart 22629/06 RGB+W garden light controller
 - Brilliant Smart PIR outdoor sensor light switch
 - Brizlabs string lights
 - Calex S45 Clear E27 lightbulb
+- Cloudy Bay LFMC815SMWH dual-zone RGB+CCT ceiling light
 - Deltaco LED Strip (SH-LW5M)
 - Deta/Arlec motion sensor lights (DET100HA/DET102HA/MAL315HA)
 - Deta 6910HA series2 dimmer switch
@@ -973,6 +990,7 @@ of device.
 - Elegrp DTR10 dimmer light switch
 - Enbrighten Café string lights
 - Enbrighten Curtain lights
+- Enbrighten Security light
 - EZValo Smart desk lamp
 - Fancy LEDs screen sync light 2.0
 - Feit dimmer (may work with other brands that just have a switch, dimmer and
@@ -1087,6 +1105,7 @@ of device.
 - Moes SCS80 Touch curtain switch with backlight and timing control
 - Moes WS-USR-2C double curtain switch with backlight
 - Moes WS-Y-EUC curtain switch with backlight and timing control
+- Novo Q1-3E-1.2 vertical blinds
 - Outdoor Inc zip blind
 - QS-WIFI-C01(BK) curtain module
 - QS-WIFI-C02 dual curtain module
@@ -1107,7 +1126,8 @@ of device.
 - Abir X8 and X9 vacuum cleaners
 - Airrobo P20 vacuum cleaner
 - Blaupunkt XBoost vacuum cleaner
-- Cecotec Conga 1970, X70, Z100 vacuum cleaners
+- Cecotec Conga 1970, 11090, X70, Z100 vacuum cleaners
+- eufy RoboVac 35C vacuum cleaner
 - Gadnic AC800 mopping vacuum cleaner
 - Horniture G20, Q6 Pro vacuum cleaners
 - iHome Autoac Nova vacuum cleaner
@@ -1266,11 +1286,13 @@ port and password.
 - Happy Paws CoreBox litter box
 - Homall DE-10115O 90L cat litter box
 - HoneyGuardian S56 pet feeder
+- iHunt V7 cat litter box
 - iLonda L88 fish feeder
 - Imipaw DUW21 WBR3D cat feeder
 - iPettie W5 and FW54 pet feeders
 - Kalado KPF01 pet feeder
 - Kanchou pet fountain
+- Kogan F28W pet feeder
 - Leo's Loo Too pet toilet
 - Littepets MA2 series Cute Baby cat litter box
 - LSC Smart Connect pet feeder
@@ -1330,6 +1352,7 @@ port and password.
 - Universal remote control with temperature and humidity sensors
 - S11+ IR/RF remote controller
 - Universal remote controller (must match by product id - report yours if not listed and it uses dps 201 and 202 only)
+- WL-IRT remote control with temperature and humidity sensors
 - Woox R7246 remote control with temperature and humidity sensors
 - YET YET6956WTR-B 240-930MHz RF 4 button controller
 
@@ -1357,7 +1380,7 @@ port and password.
 - Stahlmann Smart water leak control system
 - Sunlary indoor plant watering system
 - Wasserstein AquaPal water monitor
-- WD-01GDE irrigation controller 
+- WD-01GDE irrigation controller
 - Zemismart DP-WBS01 8-zone sprinkler controller (also sold as Benexmart and other brands)
 
 ### Miscellaneous
@@ -1371,10 +1394,12 @@ port and password.
 - Aquark Mr. Pure salt pool chlorinator
 - ASIP-0622 indoor planter
 - Bcetasy 18-in-1 air quality monitor
+- Bio-UV O'Clear Elite Connect pool controller
 - Boundless Brothers PA-210W gas alarm
 - Brennenstuhl WFD3050P PIR motion activated CCT spotlight
 - Bresser Smart 7-in-1 weather station
 - Bresser Smart Thermo-hygrometer
+- Briidea BR-157 salt chlorinator
 - BW salt pool chlorinator
 - BWT Energy Saver pool pump controller
 - CallToU Caregiver Pager call button
@@ -1392,8 +1417,10 @@ port and password.
 - EM3395TY-2 weather station
 - Emax EM3378 Weather Station (selling as Hiper P1 and other rebrands)
 - EPT ultrasonic 3m and TLC2404LS-WL 8m tank level sensor
+- Ergo Control standing desk
 - Eureka ERK-S62 adjustable desk
 - Goldair Platinum SleepSmart electric blanket
+- GoPool/GoPiscine IG1-1515VS pool pump
 - GratKit filament dryer
 - GZAIR radon gas detector
 - Haier Nayun NY-GS-04 combustible gas alarm
@@ -1402,6 +1429,7 @@ port and password.
 - Haozee PS10 mmWave presence sensing light switch
 - Holman Helios weather station
 - Houschen anti-fog bathroom mirror with lights
+- HQL DS-123 radar switch
 - HRT AS90 temperature and humidity alarm
 - HX-002-Z human presence sensor
 - iHseno ZTU human presence sensor
@@ -1416,17 +1444,19 @@ port and password.
 - Kogan KAWHTNOSLPA white noise sleep aid
 - Konlen SNT957W-TDE E3S temperature alarm
 - Konlen/Rockson WF96L water level controller
+- LiveFine P30 pill dispenser
 - Madimack InverChlor pool salt and mineral chlorinator
 - Madimack InverFlow Pro pool pump (also AquaForte Inverter VSP, Aquagem Inverpro)
 - Majestic 12/50 salt chlorinator
 - Manta Windy MT0200B weather station
 - Mayborn GroClock Connect sleep training alarm clock (also sold under Tommee Tippee and other brands)
 - ME201W level sensor
+- MG2-6HW breathing mmWave radar
 - Mirabella Genio motion sensor
 - Moes human presence sensor
 - Moes single outlet water timer
 - Moes smart wake up light alarm clock
-- Momcozy white noise machine (2 variants)
+- Momcozy DreamSync and 2 other sound machines
 - Mustool MT15/MT29 air quality box
 - Nedis WIFIPD10WT pill dispenser
 - Nedis WIFISA10CWT air quality monitor
@@ -1520,7 +1550,7 @@ port and password.
 - Nice Digi door lock
 - Orion DL021HA lock
 - O'TU R1O1 fingerprint door lock
-- Parkside PBB-A1 water timer 
+- Parkside PBB-A1 water timer
 - Positivo Smart keypad and voice locks
 - Primebras Athenas lock
 - PT216/PT19DB-2 temperature and humidity sensor
@@ -1553,7 +1583,8 @@ entity types as sub devices.
 - Avatto TRV06 radiator valve (also sold branded as Thaleos)
 - Avatto ZWT198 thermostat
 - Beok BAC-009 smart knob thermostat
-- Generic Zigbee Door Sensor
+- Door Sensor
+- Ekaza EKAV-T229Z door lock
 - Haozee RB-SRAIN01 solar rain sensor
 - Haozee ZG-302ZM mmWave presence dual light switch
 - Intelbras IFR7000 door lock

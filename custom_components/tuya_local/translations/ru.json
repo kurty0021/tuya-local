@@ -126,6 +126,12 @@
             }
         }
     },
+    "issues": {
+        "deprecated_camera_platform": {
+            "title": "Платформа камеры Tuya Local устарела",
+            "description": "Платформа камеры Tuya Local устарела и будет удалена в будущей версии. Пожалуйста, измените конфигурацию {config_filename}, чтобы использовать отдельные низкоуровневые сущности для каждого управления (переключатель, выбор, событие и т.д.)."
+        }
+    },
     "entity": {
         "binary_sensor": {
             "direction": {
@@ -156,6 +162,7 @@
                             "chamber_low_temperature": "Защита от низкой температуры камеры",
                             "chamber_overheat": "Защита от перегрева камеры",
                             "communication_error": "Ошибка связи",
+                            "door_open": "Дверь открыта",
                             "drain_blocked": "Заблокирован слив",
                             "evaporation_tray_low_temperature": "Защита от низкой температуры лотка для испарения",
                             "evaporation_tray_overheat": "Защита от перегрева лотка для испарения",
@@ -163,6 +170,8 @@
                             "firewall_sensor_fault": "Ошибка датчика брандмауэра",
                             "gas_leak": "Утечка газа",
                             "heating_fault": "Неисправность нагрева",
+                            "high_temperature": "Высокая температура",
+                            "low_temperature": "Низкая температура",
                             "no_water": "Нет воды",
                             "ok": "OK",
                             "overflow": "Переполнение",
@@ -354,6 +363,19 @@
                     }
                 }
             },
+            "fireplace": {
+                "name": "Камин",
+                "state_attributes": {
+                    "preset_mode": {
+                        "state": {
+                            "low": "Низкий",
+                            "medium": "Средний",
+                            "high": "Высокий",
+                            "flame_only": "Только пламя"
+                        }
+                    }
+                }
+            },
             "heater": {
                 "name": "Обогреватель",
                 "state_attributes": {
@@ -451,6 +473,7 @@
                             "medium": "Средний",
                             "high": "Высокий",
                             "strong": "Сильный",
+                            "fresh": "Свежий",
                             "displayoff": "Дисплей выкл"
                         }
                     }
@@ -645,7 +668,9 @@
                     "hotwater_cool": "Горячая вода и охлаждение",
                     "hotwater_heat": "Горячая вода и нагрев",
                     "hotwater_auto": "Горячая вода и авто",
-                    "hotwater_floor_heat": "Горячая вода и теплый пол"
+                    "hotwater_floor_heat": "Горячая вода и теплый пол",
+                    "on": "Вкл",
+                    "linked": "Связанный"
                 }
             },
             "initial_state": {
@@ -704,6 +729,13 @@
                     "slovak": "Slovenčina",
                     "thai": "ไทย",
                     "vietnamese": "Tiếng Việt",
+                    "english_au": "English (Australia)",
+                    "english_ca": "English (Canada)",
+                    "english_in": "English (India)",
+                    "english_us": "English (United States)",
+                    "french_ca": "Français (Canada)",
+                    "hindi": "हिंदी",
+                    "spanish_us": "Español (Estados Unidos)",
                     "off": "Выкл"
                 }
             },
@@ -724,7 +756,12 @@
                     "custom": "Пользовательский",
                     "mode_1": "Режим 1",
                     "mode_2": "Режим 2",
-                    "mode_3": "Режим 3"
+                    "mode_3": "Режим 3",
+                    "door": "Дверь",
+                    "timer": "Таймер",
+                    "24h": "24 часа",
+                    "30m": "30 минут",
+                    "1m": "1 минута"
                 }
             },
             "mopping": {
@@ -1317,7 +1354,12 @@
                     "drain_normal_water": "Слив обычной воды",
                     "high_temperature_emptying": "Опорожнение при высокой температуре",
                     "high_temperature_emptied": "Опорожнение при высокой температуре завершено",
-                    "storage": "Хранение"
+                    "storage": "Хранение",
+                    "covered": "Покрыто",
+                    "cover_detected": "Обнаружено покрытие",
+                    "boost": "Ускорение",
+                    "from_grid": "От сети",
+                    "generating": "Генерация"
                 }
             },
             "time_remaining": {

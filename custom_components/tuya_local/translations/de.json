@@ -126,6 +126,12 @@
             }
         }
     },
+    "issues": {
+        "deprecated_camera_platform": {
+            "title": "Die Tuya Local Kamera-Plattform ist veraltet",
+            "description": "Die Tuya Local Kamera-Plattform ist veraltet und wird in einer zukünftigen Version entfernt. Bitte ändern Sie die Konfiguration {config_filename}, um separate Low-Level-Entitäten für jede Steuerung (Schalter, Auswahl, Ereignis usw.) zu verwenden."
+        }
+    },
     "entity": {
         "binary_sensor": {
             "direction": {
@@ -156,6 +162,7 @@
                             "chamber_low_temperature": "Kammer Niedertemperaturschutz",
                             "chamber_overheat": "Kammer Überhitzungsschutz",
                             "communication_error": "Kommunikationsfehler",
+                            "door_open": "Tür offen",
                             "drain_blocked": "Abfluss blockiert",
                             "evaporation_tray_low_temperature": "Verdunstungsschale Niedertemperaturschutz",
                             "evaporation_tray_overheat": "Verdunstungsschale Überhitzungsschutz",
@@ -163,6 +170,8 @@
                             "firewall_sensor_fault": "Firewall-Sensorfehler",
                             "gas_leak": "Gasleck",
                             "heating_fault": "Heizungsfehler",
+                            "high_temperature": "Hohe Temperatur",
+                            "low_temperature": "Niedrige Temperatur",
                             "no_water": "Kein Wasser",
                             "ok": "OK",
                             "overflow": "Überlauf",
@@ -354,6 +363,19 @@
                     }
                 }
             },
+            "fireplace": {
+                "name": "Kamin",
+                "state_attributes": {
+                    "preset_mode": {
+                        "state": {
+                            "low": "Niedrig",
+                            "medium": "Mittel",
+                            "high": "Hoch",
+                            "flame_only": "Nur Flamme"
+                        }
+                    }
+                }
+            },
             "heater": {
                 "name": "Heizung",
                 "state_attributes": {
@@ -451,6 +473,7 @@
                             "medium": "Mittel",
                             "high": "Hoch",
                             "strong": "Stark",
+                            "fresh": "Frisch",
                             "displayoff": "Anzeige aus"
                         }
                     }
@@ -645,7 +668,9 @@
                     "hotwater_cool": "Warmwasser Kühlen",
                     "hotwater_heat": "Warmwasser Heizen",
                     "hotwater_auto": "Warmwasser Auto",
-                    "hotwater_floor_heat": "Warmwasser Bodenheizung"
+                    "hotwater_floor_heat": "Warmwasser Bodenheizung",
+                    "on": "An",
+                    "linked": "Verknüpft"
                 }
             },
             "initial_state": {
@@ -704,6 +729,13 @@
                     "slovak": "Slovenčina",
                     "thai": "ไทย",
                     "vietnamese": "Tiếng Việt",
+                    "english_au": "English (Australia)",
+                    "english_ca": "English (Canada)",
+                    "english_in": "English (India)",
+                    "english_us": "English (United States)",
+                    "french_ca": "Français (Canada)",
+                    "hindi": "हिंदी",
+                    "spanish_us": "Español (Estados Unidos)",
                     "off": "Aus"
                 }
             },
@@ -724,7 +756,12 @@
                     "custom": "Benutzerdefiniert",
                     "mode_1": "Modus 1",
                     "mode_2": "Modus 2",
-                    "mode_3": "Modus 3"
+                    "mode_3": "Modus 3",
+                    "door": "Tür",
+                    "timer": "Timer",
+                    "24h": "24 Stunden",
+                    "30m": "30 Minuten",
+                    "1m": "1 Minute"
                 }
             },
             "mopping": {
@@ -1317,7 +1354,12 @@
                     "drain_normal_water": "Normales Wasser ablassen",
                     "high_temperature_emptying": "Hochtemperatur-Leerung",
                     "high_temperature_emptied": "Hochtemperatur-Leerung abgeschlossen",
-                    "storage": "Lagerung"
+                    "storage": "Lagerung",
+                    "covered": "Abgedeckt",
+                    "cover_detected": "Abdeckung erkannt",
+                    "boost": "Boost",
+                    "from_grid": "Vom Netz",
+                    "generating": "Generieren"
                 }
             },
             "time_remaining": {

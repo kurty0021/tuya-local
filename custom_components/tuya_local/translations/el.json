@@ -126,6 +126,12 @@
             }
         }
     },
+    "issues": {
+        "deprecated_camera_platform": {
+            "title": "Η πλατφόρμα κάμερας Tuya Local είναι παρωχημένη",
+            "description": "Η πλατφόρμα κάμερας Tuya Local είναι παρωχημένη και θα αφαιρεθεί σε μελλοντική έκδοση. Παρακαλώ αλλάξτε το αρχείο ρυθμίσεων {config_filename} για να χρησιμοποιήσετε ξεχωριστές οντότητες χαμηλού επιπέδου για κάθε έλεγχο (διακόπτης, επιλογή, συμβάν κ.λπ.)."
+        }
+    },
     "entity": {
         "binary_sensor": {
             "direction": {
@@ -156,6 +162,7 @@
                             "chamber_low_temperature": "Χαμηλή θερμοκρασία θαλάμου",
                             "chamber_overheat": "Υπερθέρμανση θαλάμου",
                             "communication_error": "Σφάλμα επικοινωνίας",
+                            "door_open": "Ανοιχτή πόρτα",
                             "drain_blocked": "Φραγμένη αποχέτευση",
                             "evaporation_tray_low_temperature": "Χαμηλή θερμοκρασία δίσκου εξάτμισης",
                             "evaporation_tray_overheat": "Υπερθέρμανση δίσκου εξάτμισης",
@@ -163,6 +170,8 @@
                             "firewall_sensor_fault": "Σφάλμα αισθητήρα firewall",
                             "gas_leak": "Διαρροή αερίου",
                             "heating_fault": "Σφάλμα θέρμανσης",
+                            "high_temperature": "Υψηλή θερμοκρασία",
+                            "low_temperature": "Χαμηλή θερμοκρασία",
                             "no_water": "Χωρίς νερό",
                             "ok": "OK",
                             "overflow": "Υπερχείλιση",
@@ -354,6 +363,19 @@
                     }
                 }
             },
+            "fireplace": {
+                "name": "Τζάκι",
+                "state_attributes": {
+                    "preset_mode": {
+                        "state": {
+                            "low": "Χαμηλή",
+                            "medium": "Μεσαία",
+                            "high": "Υψηλή",
+                            "flame_only": "Μόνο φλόγα"
+                        }
+                    }
+                }
+            },
             "heater": {
                 "name": "Θέρμανση",
                 "state_attributes": {
@@ -451,6 +473,7 @@
                             "medium": "Μεσαία",
                             "high": "Υψηλή",
                             "strong": "Δυνατή",
+                            "fresh": "Φρέσκια",
                             "displayoff": "Σβήσιμο οθόνης"
                         }
                     }
@@ -645,7 +668,9 @@
                     "hotwater_cool": "Ζεστό νερό και ψύξη",
                     "hotwater_heat": "Ζεστό νερό και θέρμανση",
                     "hotwater_auto": "Αυτόματο ζεστό νερό",
-                    "hotwater_floor_heat": "Ζεστό νερό και θέρμανση πατώματος"
+                    "hotwater_floor_heat": "Ζεστό νερό και θέρμανση πατώματος",
+                    "on": "Ενεργοποίηση",
+                    "linked": "Συνδε"
                 }
             },
             "initial_state": {
@@ -704,6 +729,13 @@
                     "slovak": "Slovenčina",
                     "thai": "ไทย",
                     "vietnamese": "Tiếng Việt",
+                    "english_au": "English (Australia)",
+                    "english_ca": "English (Canada)",
+                    "english_in": "English (India)",
+                    "english_us": "English (United States)",
+                    "french_ca": "Français (Canada)",
+                    "hindi": "हिंदी",
+                    "spanish_us": "Español (Estados Unidos)",
                     "off": "Απενεργοποίηση"
                 }
             },
@@ -724,7 +756,12 @@
                     "custom": "Προσαρμοσμένο",
                     "mode_1": "Λειτουργία 1",
                     "mode_2": "Λειτουργία 2",
-                    "mode_3": "Λειτουργία 3"
+                    "mode_3": "Λειτουργία 3",
+                    "door": "Πόρτα",
+                    "timer": "Χρονοδιακόπτης",
+                    "24h": "24 ώρες",
+                    "30m": "30 λεπτά",
+                    "1m": "1 λεπτό"
                 }
             },
             "mopping": {
@@ -1317,7 +1354,12 @@
                     "drain_normal_water": "Αποστράγγιση κανονικού νερού",
                     "high_temperature_emptying": "Αποστράγγιση υψηλής θερμοκρασίας",
                     "high_temperature_emptied": "Αποστράγγιση υψηλής θερμοκρασίας ολοκληρώθηκε",
-                    "storage": "Αποθήκευση"
+                    "storage": "Αποθήκευση",
+                    "covered": "Καλυμμένο",
+                    "cover_detected": "Ανιχνεύθηκε κάλυμμα",
+                    "boost": "Ενίσχυση",
+                    "from_grid": "Από το δίκτυο",
+                    "generating": "Παραγωγή"
                 }
             },
             "time_remaining": {
