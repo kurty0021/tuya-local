@@ -27,8 +27,26 @@ jobs:
           BEHIND=$(git rev-list --count HEAD..upstream/main)
           if [ "$BEHIND" -eq "0" ]; then
             echo "Fork is already up to date with upstream/main."
-            exit 0
+          else
+            echo "Fork is $BEHIND commits behind upstream/main. Merging..."
+            git merge --no-edit -X theirs upstream/main
+            git push origin main
           fi
-          echo "Fork is $BEHIND commits behind upstream/main. Merging..."
-          git merge --no-edit -X theirs upstream/main
-          git push origin main
+
+      - name: Create tag and release if version is new
+        env:
+          GH_TOKEN: ${{ secrets.SYNC_TOKEN || secrets.GITHUB_TOKEN }}
+        run: |
+          VERSION=$(python3 -c "import json; print(json.load(open('custom_components/tuya_local/manifest.json'))['version'])")
+          echo "Manifest version: $VERSION"
+          if git ls-remote --exit-code --tags origin "refs/tags/$VERSION" >/dev/null 2>&1; then
+            echo "Tag $VERSION already exists."
+          else
+            echo "Creating tag and release $VERSION on fork main..."
+            git tag "$VERSION"
+            git push origin "$VERSION"
+            gh release create "$VERSION" \
+              --title "$VERSION" \
+              --notes "Synced with make-all/tuya-local (includes custom device configs)." \
+              --target main
+          fi
